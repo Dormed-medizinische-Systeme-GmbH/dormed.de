@@ -1259,7 +1259,7 @@
           <div class="od-tl__card-inner">
             <span class="od-tl__year">1997</span>
             <h3 class="od-tl__card-h3">Expansion: DORMED NORD</h3>
-            <p class="od-tl__card-body">emeinsam mit Ernst Meitsch gründete Thomas Stücker-Everding die DORMED NORD — zunächst Hamburg, später ergänzt durch Bremen und Kiel. Meitsch übergab den Staffelstab beim Eintritt in den Ruhestand.</p>
+            <p class="od-tl__card-body">Gemeinsam mit Ernst Meitsch gründete Thomas Stücker-Everding die DORMED NORD — zunächst Hamburg, später ergänzt durch Bremen und Kiel. Meitsch übergab den Staffelstab beim Eintritt in den Ruhestand.</p>
             <div class="od-tl__logo">
               <div class="od-tl__logo-frame">
                 <img src="/assets/img/418bfba7-0af2-4c2e-5030-cf4fd7806500.png" alt="DORMED NORD Logo" loading="lazy" />
