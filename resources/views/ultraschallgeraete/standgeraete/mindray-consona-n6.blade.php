@@ -198,6 +198,14 @@
         </div>
         <h1 class="cn6-hero__h1">Mindray<span>Consona N6</span></h1>
         <p class="cn6-hero__tagline">Das Consona N6 ist der günstigste Einstieg in die ZST+-Plattform — mit 21,5"-Monitor, 13,3"-Touchscreen und 4 Schallkopfports. Volle 3D/4D-Fähigkeit, integrierter Akku und das kompakteste Design der Consona-Serie. Für Praxen mit klarem Budgetfokus und überschaubarem Untersuchungsspektrum.</p>
+
+          <div class="cn6-hero__feature">
+            <div class="cn5-hero__feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div>
+            <div class="cn6-hero__feature-text">
+              <span class="cn5-hero__feature-title">X-Insight Plattform</span>
+              <span class="cn6-hero__feature-sub">Solide Bildgebung für die tägliche Grundversorgung — günstigster Einstieg ins Mindray-Lineup</span>
+            </div>
+          </div>
         <div class="cn6-hero__features">
           <div class="cn6-hero__feature">
             <div class="cn6-hero__feature-icon"><svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
