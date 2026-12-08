@@ -1045,13 +1045,6 @@
                 </div>
               </div>
               <div class="std-map__team-person">
-                <div class="std-map__avatar"><div class="std-map__avatar-init">EM</div></div>
-                <div class="std-map__person-info">
-                  <span class="std-map__person-name">Ernst Meitsch</span>
-                  <span class="std-map__person-role">Vertrieb</span>
-                </div>
-              </div>
-              <div class="std-map__team-person">
                 <div class="std-map__avatar"><div class="std-map__avatar-init">OH</div></div>
                 <div class="std-map__person-info">
                   <span class="std-map__person-name">Oliver Hobbie</span>
@@ -1476,7 +1469,7 @@
     <div class="std-team__head" id="std-team-head">
       <div class="std-team__label">Unser Team</div>
       <h2 class="std-team__h2">Menschen, die <span>für Sie da sind.</span></h2>
-      <p class="std-team__sub">16 Mitarbeiter an vier Standorten — in Vertrieb, Service, Backoffice und Geschäftsführung. Alle mit einem gemeinsamen Ziel: Ihre Praxis bestens betreut.</p>
+      <p class="std-team__sub">15 Mitarbeiter an vier Standorten — in Vertrieb, Service, Backoffice und Geschäftsführung. Alle mit einem gemeinsamen Ziel: Ihre Praxis bestens betreut.</p>
     </div>
 
     <!-- ── Geschäftsführung ── -->
@@ -1509,7 +1502,7 @@
     <div class="std-team__group" id="std-grp-vtb">
       <div class="std-team__group-head">
         <div class="std-team__group-title">Vertrieb &amp; Beratung</div>
-        <div class="std-team__group-count">4 Personen</div>
+        <div class="std-team__group-count">3 Personen</div>
       </div>
       <div class="std-team__list">
 
@@ -1561,21 +1554,6 @@
           </div>
         </div>
 
-        <div class="std-team__row">
-          <div class="std-team__row-avatar">
-            <img src="/assets/img/9bf87314-f630-460d-32f9-bf725c387300.jpg" alt="Ernst Meitsch" loading="lazy"
-                 onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
-            <div class="std-team__row-avatar-init" style="display:none">EM</div>
-          </div>
-          <div class="std-team__row-info">
-            <div class="std-team__row-name">Ernst Meitsch</div>
-            <div class="std-team__row-role">Vertrieb</div>
-          </div>
-          <div class="std-team__row-tags">
-            <span class="std-team__tag std-team__tag--hh"><a href="/standorte/hamburg/" style="color:inherit;text-decoration:none">Hamburg</a></span>
-            <span class="std-team__tag std-team__tag--fn">Vertrieb</span>
-          </div>
-        </div>
 
       </div>
     </div>
