@@ -1022,13 +1022,13 @@
           <span class="std-team__name">Dario Kowol</span>
           <span class="std-team__role">Medical Service Support</span>
           <div class="std-team__contacts">
-            <a href="tel:01724071111" class="std-team__contact">
+            <a href="tel:02301188600" class="std-team__contact">
               <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.65 3.35 2 2 0 0 1 3.62 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16z"/></svg>
-              0172 / 40 71 111
+              02301 188600
             </a>
-            <a href="mailto:d.kowol@dormed.de  " class="std-team__contact">
+            <a href="mailto:mail@dormed.de" class="std-team__contact">
               <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              d.kowol@dormed.de  
+              mail@dormed.de
             </a>
           </div>
         </div>
